@@ -1,0 +1,518 @@
+[20-Aug-2026 01:30:59 Asia/Tehran] [Postyar Migration] START v2_add_plan_columns
+[20-Aug-2026 01:30:59 Asia/Tehran] [Postyar Migration] OK v2_add_plan_columns
+[20-Aug-2026 01:30:59 Asia/Tehran] [Postyar Migration] START v2_add_user_columns
+[20-Aug-2026 01:30:59 Asia/Tehran] [Postyar Migration] OK v2_add_user_columns
+[20-Aug-2026 01:30:59 Asia/Tehran] [Postyar Migration] START v2_add_ticket_columns
+[20-Aug-2026 01:30:59 Asia/Tehran] [Postyar Migration] OK v2_add_ticket_columns
+[20-Aug-2026 01:30:59 Asia/Tehran] [Postyar Migration] START v2_create_tickets_table
+[20-Aug-2026 01:30:59 Asia/Tehran] [Postyar Migration] OK v2_create_tickets_table
+[20-Aug-2026 01:30:59 Asia/Tehran] [Postyar Migration] START v3_referral_wallet
+[20-Aug-2026 01:30:59 Asia/Tehran] [Postyar Migration] OK v3_referral_wallet
+[20-Aug-2026 01:30:59 Asia/Tehran] [Postyar Migration] START v4_sms_system
+[20-Aug-2026 01:30:59 Asia/Tehran] [Postyar Migration] OK v4_sms_system
+[20-Aug-2026 01:30:59 Asia/Tehran] [Postyar Migration] START v5_email_templates
+[20-Aug-2026 01:30:59 Asia/Tehran] [Postyar Migration] OK v5_email_templates
+[20-Aug-2026 01:30:59 Asia/Tehran] [Postyar Migration] START v6_link_tracking
+[20-Aug-2026 01:30:59 Asia/Tehran] [Postyar Migration] OK v6_link_tracking
+[20-Aug-2026 01:30:59 Asia/Tehran] [Postyar Migration] START v7_birthday_column
+[20-Aug-2026 01:30:59 Asia/Tehran] [Postyar Migration] OK v7_birthday_column
+[20-Aug-2026 01:30:59 Asia/Tehran] [Postyar Migration] START v8_scheduled_posts_target_channels
+[20-Aug-2026 01:30:59 Asia/Tehran] [Postyar Migration] OK v8_scheduled_posts_target_channels
+[20-Aug-2026 01:30:59 Asia/Tehran] [Postyar Migration] START v9_create_plans_table
+[20-Aug-2026 01:30:59 Asia/Tehran] [Postyar Migration] OK v9_create_plans_table
+[20-Aug-2026 01:30:59 Asia/Tehran] [Postyar Migration] START v10_ticket_categories_and_agents
+[20-Aug-2026 01:30:59 Asia/Tehran] [Postyar Migration] OK v10_ticket_categories_and_agents
+[20-Aug-2026 01:30:59 Asia/Tehran] [Postyar Migration] START v11_responder_logs_table
+[20-Aug-2026 01:30:59 Asia/Tehran] [Postyar Migration] OK v11_responder_logs_table
+[20-Aug-2026 01:30:59 Asia/Tehran] [Postyar Migration] START v12_notifications_table
+[20-Aug-2026 01:30:59 Asia/Tehran] [Postyar Migration] OK v12_notifications_table
+[20-Aug-2026 01:30:59 Asia/Tehran] [Postyar Migration] START v13_concurrency_indexes
+[20-Aug-2026 01:30:59 Asia/Tehran] [Postyar Migration] OK v13_concurrency_indexes
+[20-Aug-2026 01:30:59 Asia/Tehran] [Postyar Migration] START v14_anti_abuse_idempotency
+[20-Aug-2026 01:30:59 Asia/Tehran] [Postyar Migration] OK v14_anti_abuse_idempotency
+[20-Aug-2026 01:30:59 Asia/Tehran] [Postyar Migration] START v15_auth_otp_hardening
+[20-Aug-2026 01:30:59 Asia/Tehran] [Postyar Migration] OK v15_auth_otp_hardening
+[20-Aug-2026 01:30:59 Asia/Tehran] [Postyar Migration] START v16_tenant_isolation_webhook_hardening
+[20-Aug-2026 01:31:00 Asia/Tehran] [Postyar Migration] OK v16_tenant_isolation_webhook_hardening
+[20-Aug-2026 01:31:00 Asia/Tehran] [Postyar Migration] START v17_concurrency_delivery_integrity
+[20-Aug-2026 01:31:00 Asia/Tehran] [Postyar Migration] OK v17_concurrency_delivery_integrity
+[20-Aug-2026 01:31:00 Asia/Tehran] [Postyar Migration] START v18_financial_integrity
+[20-Aug-2026 01:31:00 Asia/Tehran] [Postyar Migration] OK v18_financial_integrity
+[20-Aug-2026 01:31:00 Asia/Tehran] [Postyar Migration] START v19_entitlement_identity_integrity
+[20-Aug-2026 01:31:00 Asia/Tehran] [Postyar Migration] OK v19_entitlement_identity_integrity
+[20-Aug-2026 01:31:00 Asia/Tehran] [Postyar Migration] START v20_adversarial_identity_bootstrap
+[20-Aug-2026 01:31:00 Asia/Tehran] [Postyar Migration] OK v20_adversarial_identity_bootstrap
+[20-Aug-2026 01:31:00 Asia/Tehran] [Postyar Migration] START v21_performance_scale_indexes
+[20-Aug-2026 01:31:01 Asia/Tehran] [Postyar Migration] OK v21_performance_scale_indexes
+[20-Aug-2026 01:31:01 Asia/Tehran] [Postyar Migration] START v22_observability_jobs
+[20-Aug-2026 01:31:01 Asia/Tehran] [Postyar Migration] OK v22_observability_jobs
+[20-Aug-2026 01:31:01 Asia/Tehran] [Postyar Migration] START v23_advertising
+[20-Aug-2026 01:31:01 Asia/Tehran] [Postyar Migration] OK v23_advertising
+[20-Aug-2026 01:31:01 Asia/Tehran] [Postyar Migration] START v24_ad_sales_workflow
+[20-Aug-2026 01:31:02 Asia/Tehran] [Postyar Migration] OK v24_ad_sales_workflow
+[20-Aug-2026 01:31:02 Asia/Tehran] [Postyar Migration] START v25_provider_configuration
+[20-Aug-2026 01:31:02 Asia/Tehran] [Postyar Migration] OK v25_provider_configuration
+[20-Aug-2026 01:31:02 Asia/Tehran] [Postyar Migration] START v26_payment_settlement
+[20-Aug-2026 01:31:02 Asia/Tehran] [Postyar Migration] OK v26_payment_settlement
+[20-Aug-2026 01:31:02 Asia/Tehran] [Postyar Migration] START v27_scale_concurrency_hardening
+[20-Aug-2026 01:31:03 Asia/Tehran] [Postyar Migration] OK v27_scale_concurrency_hardening
+[20-Aug-2026 01:33:52 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 161
+[20-Aug-2026 01:33:52 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 161
+[20-Aug-2026 01:33:52 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 161
+[20-Aug-2026 01:33:52 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 161
+[20-Aug-2026 01:33:52 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 161
+[20-Aug-2026 01:33:52 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 161
+[20-Aug-2026 01:33:52 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 161
+[20-Aug-2026 01:33:52 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 161
+[20-Aug-2026 01:33:52 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 161
+[20-Aug-2026 01:33:52 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 161
+[20-Aug-2026 01:35:53 Asia/Tehran] [Postyar Router] FATAL: PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'bazarekhane_postsql.ticket_categories' doesn't exist in /home2/bazarekhane/postyar-private/app/Controllers/MainController.php:353 | Trace: #0 /home2/bazarekhane/postyar-private/app/Controllers/MainController.php(353): PDO->query()
+#1 [internal function]: WHCM\Controllers\MainController->dashboard()
+#2 /home2/bazarekhane/postyar-private/app/Core/Router.php(98): call_user_func_array()
+#3 /home2/bazarekhane/postyar-private/app/Core/Router.php(76): WHCM\Core\Router::execute()
+#4 /home2/bazarekhane/postyar-private/public/index.php(205): WHCM\Core\Router::dispatch()
+#5 /home2/bazarekhane/public_html/index.php(15): require('/home2/bazarekh...')
+#6 {main}
+[20-Aug-2026 01:39:49 Asia/Tehran] [Postyar Router] FATAL: PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'bazarekhane_postsql.ticket_categories' doesn't exist in /home2/bazarekhane/postyar-private/app/Controllers/MainController.php:353 | Trace: #0 /home2/bazarekhane/postyar-private/app/Controllers/MainController.php(353): PDO->query()
+#1 [internal function]: WHCM\Controllers\MainController->dashboard()
+#2 /home2/bazarekhane/postyar-private/app/Core/Router.php(98): call_user_func_array()
+#3 /home2/bazarekhane/postyar-private/app/Core/Router.php(76): WHCM\Core\Router::execute()
+#4 /home2/bazarekhane/postyar-private/public/index.php(205): WHCM\Core\Router::dispatch()
+#5 /home2/bazarekhane/public_html/index.php(15): require('/home2/bazarekh...')
+#6 {main}
+[20-Aug-2026 01:55:45 Asia/Tehran] [Postyar Router] FATAL: PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'bazarekhane_postsql.ticket_categories' doesn't exist in /home2/bazarekhane/postyar-private/app/Controllers/MainController.php:353 | Trace: #0 /home2/bazarekhane/postyar-private/app/Controllers/MainController.php(353): PDO->query()
+#1 [internal function]: WHCM\Controllers\MainController->dashboard()
+#2 /home2/bazarekhane/postyar-private/app/Core/Router.php(98): call_user_func_array()
+#3 /home2/bazarekhane/postyar-private/app/Core/Router.php(76): WHCM\Core\Router::execute()
+#4 /home2/bazarekhane/postyar-private/public/index.php(205): WHCM\Core\Router::dispatch()
+#5 /home2/bazarekhane/public_html/index.php(15): require('/home2/bazarekh...')
+#6 {main}
+[20-Aug-2026 01:55:49 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 161
+[20-Aug-2026 01:55:49 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 161
+[20-Aug-2026 01:55:49 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 161
+[20-Aug-2026 01:55:49 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 161
+[20-Aug-2026 01:55:49 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 161
+[20-Aug-2026 01:55:49 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 161
+[20-Aug-2026 01:55:49 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 161
+[20-Aug-2026 01:55:49 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 161
+[20-Aug-2026 01:55:49 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 161
+[20-Aug-2026 01:55:49 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 161
+[20-Aug-2026 01:55:53 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 161
+[20-Aug-2026 01:55:53 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 161
+[20-Aug-2026 01:55:53 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 161
+[20-Aug-2026 01:55:53 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 161
+[20-Aug-2026 01:55:53 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 161
+[20-Aug-2026 01:55:53 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 161
+[20-Aug-2026 01:55:53 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 161
+[20-Aug-2026 01:55:53 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 161
+[20-Aug-2026 01:55:53 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 161
+[20-Aug-2026 01:55:53 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 161
+[20-Aug-2026 01:57:11 Asia/Tehran] [Postyar Router] FATAL: PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'bazarekhane_postsql.ticket_categories' doesn't exist in /home2/bazarekhane/postyar-private/app/Controllers/MainController.php:353 | Trace: #0 /home2/bazarekhane/postyar-private/app/Controllers/MainController.php(353): PDO->query()
+#1 [internal function]: WHCM\Controllers\MainController->dashboard()
+#2 /home2/bazarekhane/postyar-private/app/Core/Router.php(98): call_user_func_array()
+#3 /home2/bazarekhane/postyar-private/app/Core/Router.php(76): WHCM\Core\Router::execute()
+#4 /home2/bazarekhane/postyar-private/public/index.php(205): WHCM\Core\Router::dispatch()
+#5 /home2/bazarekhane/public_html/index.php(15): require('/home2/bazarekh...')
+#6 {main}
+[20-Aug-2026 02:08:29 Asia/Tehran] [Postyar Router] FATAL: PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'bazarekhane_postsql.ticket_categories' doesn't exist in /home2/bazarekhane/postyar-private/app/Controllers/MainController.php:353 | Trace: #0 /home2/bazarekhane/postyar-private/app/Controllers/MainController.php(353): PDO->query()
+#1 [internal function]: WHCM\Controllers\MainController->dashboard()
+#2 /home2/bazarekhane/postyar-private/app/Core/Router.php(98): call_user_func_array()
+#3 /home2/bazarekhane/postyar-private/app/Core/Router.php(76): WHCM\Core\Router::execute()
+#4 /home2/bazarekhane/postyar-private/public/index.php(205): WHCM\Core\Router::dispatch()
+#5 /home2/bazarekhane/public_html/index.php(15): require('/home2/bazarekh...')
+#6 {main}
+[20-Aug-2026 02:22:06 Asia/Tehran] PHP Warning:  Undefined variable $recipient_count in /home2/bazarekhane/postyar-private/app/Views/partials/admin-sms-settings.php on line 194
+[20-Aug-2026 02:22:06 Asia/Tehran] [Postyar Router] FATAL: TypeError: WHCM\Domain\TextFormat::fa_digits(): Argument #1 ($str) must be of type string, null given, called in /home2/bazarekhane/postyar-private/app/Views/partials/admin-sms-settings.php on line 194 in /home2/bazarekhane/postyar-private/app/Domain/TextFormat.php:22 | Trace: #0 /home2/bazarekhane/postyar-private/app/Views/partials/admin-sms-settings.php(194): WHCM\Domain\TextFormat::fa_digits()
+#1 /home2/bazarekhane/postyar-private/app/Views/admin.php(1207): include('/home2/bazarekh...')
+#2 /home2/bazarekhane/postyar-private/app/Controllers/BaseController.php(133): include('/home2/bazarekh...')
+#3 /home2/bazarekhane/postyar-private/app/Controllers/MainController.php(901): WHCM\Controllers\BaseController->render()
+#4 [internal function]: WHCM\Controllers\MainController->admin()
+#5 /home2/bazarekhane/postyar-private/app/Core/Router.php(98): call_user_func_array()
+#6 /home2/bazarekhane/postyar-private/app/Core/Router.php(76): WHCM\Core\Router::execute()
+#7 /home2/bazarekhane/postyar-private/public/index.php(206): WHCM\Core\Router::dispatch()
+#8 /home2/bazarekhane/public_html/index.php(15): require('/home2/bazarekh...')
+#9 {main}
+[20-Aug-2026 02:22:17 Asia/Tehran] [Postyar Router] FATAL: PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'bazarekhane_postsql.ticket_categories' doesn't exist in /home2/bazarekhane/postyar-private/app/Controllers/MainController.php:365 | Trace: #0 /home2/bazarekhane/postyar-private/app/Controllers/MainController.php(365): PDO->query()
+#1 [internal function]: WHCM\Controllers\MainController->dashboard()
+#2 /home2/bazarekhane/postyar-private/app/Core/Router.php(98): call_user_func_array()
+#3 /home2/bazarekhane/postyar-private/app/Core/Router.php(76): WHCM\Core\Router::execute()
+#4 /home2/bazarekhane/postyar-private/public/index.php(206): WHCM\Core\Router::dispatch()
+#5 /home2/bazarekhane/public_html/index.php(15): require('/home2/bazarekh...')
+#6 {main}
+[20-Aug-2026 02:22:19 Asia/Tehran] PHP Warning:  Undefined variable $recipient_count in /home2/bazarekhane/postyar-private/app/Views/partials/admin-sms-settings.php on line 194
+[20-Aug-2026 02:22:19 Asia/Tehran] [Postyar Router] FATAL: TypeError: WHCM\Domain\TextFormat::fa_digits(): Argument #1 ($str) must be of type string, null given, called in /home2/bazarekhane/postyar-private/app/Views/partials/admin-sms-settings.php on line 194 in /home2/bazarekhane/postyar-private/app/Domain/TextFormat.php:22 | Trace: #0 /home2/bazarekhane/postyar-private/app/Views/partials/admin-sms-settings.php(194): WHCM\Domain\TextFormat::fa_digits()
+#1 /home2/bazarekhane/postyar-private/app/Views/admin.php(1207): include('/home2/bazarekh...')
+#2 /home2/bazarekhane/postyar-private/app/Controllers/BaseController.php(133): include('/home2/bazarekh...')
+#3 /home2/bazarekhane/postyar-private/app/Controllers/MainController.php(901): WHCM\Controllers\BaseController->render()
+#4 [internal function]: WHCM\Controllers\MainController->admin()
+#5 /home2/bazarekhane/postyar-private/app/Core/Router.php(98): call_user_func_array()
+#6 /home2/bazarekhane/postyar-private/app/Core/Router.php(76): WHCM\Core\Router::execute()
+#7 /home2/bazarekhane/postyar-private/public/index.php(206): WHCM\Core\Router::dispatch()
+#8 /home2/bazarekhane/public_html/index.php(15): require('/home2/bazarekh...')
+#9 {main}
+[20-Aug-2026 02:23:48 Asia/Tehran] [Postyar Router] FATAL: PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'bazarekhane_postsql.ticket_categories' doesn't exist in /home2/bazarekhane/postyar-private/app/Controllers/MainController.php:365 | Trace: #0 /home2/bazarekhane/postyar-private/app/Controllers/MainController.php(365): PDO->query()
+#1 [internal function]: WHCM\Controllers\MainController->dashboard()
+#2 /home2/bazarekhane/postyar-private/app/Core/Router.php(98): call_user_func_array()
+#3 /home2/bazarekhane/postyar-private/app/Core/Router.php(76): WHCM\Core\Router::execute()
+#4 /home2/bazarekhane/postyar-private/public/index.php(206): WHCM\Core\Router::dispatch()
+#5 /home2/bazarekhane/public_html/index.php(15): require('/home2/bazarekh...')
+#6 {main}
+[20-Aug-2026 02:31:18 Asia/Tehran] [Postyar Router] FATAL: PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'bazarekhane_postsql.ticket_categories' doesn't exist in /home2/bazarekhane/postyar-private/app/Controllers/MainController.php:365 | Trace: #0 /home2/bazarekhane/postyar-private/app/Controllers/MainController.php(365): PDO->query()
+#1 [internal function]: WHCM\Controllers\MainController->dashboard()
+#2 /home2/bazarekhane/postyar-private/app/Core/Router.php(98): call_user_func_array()
+#3 /home2/bazarekhane/postyar-private/app/Core/Router.php(76): WHCM\Core\Router::execute()
+#4 /home2/bazarekhane/postyar-private/public/index.php(206): WHCM\Core\Router::dispatch()
+#5 /home2/bazarekhane/public_html/index.php(15): require('/home2/bazarekh...')
+#6 {main}
+[20-Aug-2026 02:31:54 Asia/Tehran] [Postyar Router] FATAL: PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'bazarekhane_postsql.ticket_categories' doesn't exist in /home2/bazarekhane/postyar-private/app/Controllers/MainController.php:365 | Trace: #0 /home2/bazarekhane/postyar-private/app/Controllers/MainController.php(365): PDO->query()
+#1 [internal function]: WHCM\Controllers\MainController->dashboard()
+#2 /home2/bazarekhane/postyar-private/app/Core/Router.php(98): call_user_func_array()
+#3 /home2/bazarekhane/postyar-private/app/Core/Router.php(76): WHCM\Core\Router::execute()
+#4 /home2/bazarekhane/postyar-private/public/index.php(206): WHCM\Core\Router::dispatch()
+#5 /home2/bazarekhane/public_html/index.php(15): require('/home2/bazarekh...')
+#6 {main}
+[20-Aug-2026 02:31:56 Asia/Tehran] PHP Warning:  Undefined variable $recipient_count in /home2/bazarekhane/postyar-private/app/Views/partials/admin-sms-settings.php on line 194
+[20-Aug-2026 02:31:56 Asia/Tehran] [Postyar Router] FATAL: TypeError: WHCM\Domain\TextFormat::fa_digits(): Argument #1 ($str) must be of type string, null given, called in /home2/bazarekhane/postyar-private/app/Views/partials/admin-sms-settings.php on line 194 in /home2/bazarekhane/postyar-private/app/Domain/TextFormat.php:22 | Trace: #0 /home2/bazarekhane/postyar-private/app/Views/partials/admin-sms-settings.php(194): WHCM\Domain\TextFormat::fa_digits()
+#1 /home2/bazarekhane/postyar-private/app/Views/admin.php(1207): include('/home2/bazarekh...')
+#2 /home2/bazarekhane/postyar-private/app/Controllers/BaseController.php(133): include('/home2/bazarekh...')
+#3 /home2/bazarekhane/postyar-private/app/Controllers/MainController.php(901): WHCM\Controllers\BaseController->render()
+#4 [internal function]: WHCM\Controllers\MainController->admin()
+#5 /home2/bazarekhane/postyar-private/app/Core/Router.php(98): call_user_func_array()
+#6 /home2/bazarekhane/postyar-private/app/Core/Router.php(76): WHCM\Core\Router::execute()
+#7 /home2/bazarekhane/postyar-private/public/index.php(206): WHCM\Core\Router::dispatch()
+#8 /home2/bazarekhane/public_html/index.php(15): require('/home2/bazarekh...')
+#9 {main}
+[20-Aug-2026 02:49:37 Asia/Tehran] PHP Warning:  Undefined variable $recipient_count in /home2/bazarekhane/postyar-private/app/Views/partials/admin-sms-settings.php on line 194
+[20-Aug-2026 02:49:37 Asia/Tehran] [Postyar Router] FATAL: TypeError: WHCM\Domain\TextFormat::fa_digits(): Argument #1 ($str) must be of type string, null given, called in /home2/bazarekhane/postyar-private/app/Views/partials/admin-sms-settings.php on line 194 in /home2/bazarekhane/postyar-private/app/Domain/TextFormat.php:22 | Trace: #0 /home2/bazarekhane/postyar-private/app/Views/partials/admin-sms-settings.php(194): WHCM\Domain\TextFormat::fa_digits()
+#1 /home2/bazarekhane/postyar-private/app/Views/admin.php(1214): include('/home2/bazarekh...')
+#2 /home2/bazarekhane/postyar-private/app/Controllers/BaseController.php(133): include('/home2/bazarekh...')
+#3 /home2/bazarekhane/postyar-private/app/Controllers/MainController.php(812): WHCM\Controllers\BaseController->render()
+#4 [internal function]: WHCM\Controllers\MainController->admin()
+#5 /home2/bazarekhane/postyar-private/app/Core/Router.php(98): call_user_func_array()
+#6 /home2/bazarekhane/postyar-private/app/Core/Router.php(76): WHCM\Core\Router::execute()
+#7 /home2/bazarekhane/postyar-private/public/index.php(206): WHCM\Core\Router::dispatch()
+#8 /home2/bazarekhane/public_html/index.php(15): require('/home2/bazarekh...')
+#9 {main}
+[20-Aug-2026 02:49:39 Asia/Tehran] PHP Warning:  Undefined variable $recipient_count in /home2/bazarekhane/postyar-private/app/Views/partials/admin-sms-settings.php on line 194
+[20-Aug-2026 02:49:39 Asia/Tehran] [Postyar Router] FATAL: TypeError: WHCM\Domain\TextFormat::fa_digits(): Argument #1 ($str) must be of type string, null given, called in /home2/bazarekhane/postyar-private/app/Views/partials/admin-sms-settings.php on line 194 in /home2/bazarekhane/postyar-private/app/Domain/TextFormat.php:22 | Trace: #0 /home2/bazarekhane/postyar-private/app/Views/partials/admin-sms-settings.php(194): WHCM\Domain\TextFormat::fa_digits()
+#1 /home2/bazarekhane/postyar-private/app/Views/admin.php(1214): include('/home2/bazarekh...')
+#2 /home2/bazarekhane/postyar-private/app/Controllers/BaseController.php(133): include('/home2/bazarekh...')
+#3 /home2/bazarekhane/postyar-private/app/Controllers/MainController.php(812): WHCM\Controllers\BaseController->render()
+#4 [internal function]: WHCM\Controllers\MainController->admin()
+#5 /home2/bazarekhane/postyar-private/app/Core/Router.php(98): call_user_func_array()
+#6 /home2/bazarekhane/postyar-private/app/Core/Router.php(76): WHCM\Core\Router::execute()
+#7 /home2/bazarekhane/postyar-private/public/index.php(206): WHCM\Core\Router::dispatch()
+#8 /home2/bazarekhane/public_html/index.php(15): require('/home2/bazarekh...')
+#9 {main}
+[20-Aug-2026 02:50:00 Asia/Tehran] PHP Warning:  Undefined variable $recipient_count in /home2/bazarekhane/postyar-private/app/Views/partials/admin-sms-settings.php on line 194
+[20-Aug-2026 02:50:00 Asia/Tehran] [Postyar Router] FATAL: TypeError: WHCM\Domain\TextFormat::fa_digits(): Argument #1 ($str) must be of type string, null given, called in /home2/bazarekhane/postyar-private/app/Views/partials/admin-sms-settings.php on line 194 in /home2/bazarekhane/postyar-private/app/Domain/TextFormat.php:22 | Trace: #0 /home2/bazarekhane/postyar-private/app/Views/partials/admin-sms-settings.php(194): WHCM\Domain\TextFormat::fa_digits()
+#1 /home2/bazarekhane/postyar-private/app/Views/admin.php(1214): include('/home2/bazarekh...')
+#2 /home2/bazarekhane/postyar-private/app/Controllers/BaseController.php(133): include('/home2/bazarekh...')
+#3 /home2/bazarekhane/postyar-private/app/Controllers/MainController.php(812): WHCM\Controllers\BaseController->render()
+#4 [internal function]: WHCM\Controllers\MainController->admin()
+#5 /home2/bazarekhane/postyar-private/app/Core/Router.php(98): call_user_func_array()
+#6 /home2/bazarekhane/postyar-private/app/Core/Router.php(76): WHCM\Core\Router::execute()
+#7 /home2/bazarekhane/postyar-private/public/index.php(206): WHCM\Core\Router::dispatch()
+#8 /home2/bazarekhane/public_html/index.php(15): require('/home2/bazarekh...')
+#9 {main}
+[20-Aug-2026 02:50:01 Asia/Tehran] PHP Warning:  Undefined variable $recipient_count in /home2/bazarekhane/postyar-private/app/Views/partials/admin-sms-settings.php on line 194
+[20-Aug-2026 02:50:01 Asia/Tehran] [Postyar Router] FATAL: TypeError: WHCM\Domain\TextFormat::fa_digits(): Argument #1 ($str) must be of type string, null given, called in /home2/bazarekhane/postyar-private/app/Views/partials/admin-sms-settings.php on line 194 in /home2/bazarekhane/postyar-private/app/Domain/TextFormat.php:22 | Trace: #0 /home2/bazarekhane/postyar-private/app/Views/partials/admin-sms-settings.php(194): WHCM\Domain\TextFormat::fa_digits()
+#1 /home2/bazarekhane/postyar-private/app/Views/admin.php(1214): include('/home2/bazarekh...')
+#2 /home2/bazarekhane/postyar-private/app/Controllers/BaseController.php(133): include('/home2/bazarekh...')
+#3 /home2/bazarekhane/postyar-private/app/Controllers/MainController.php(812): WHCM\Controllers\BaseController->render()
+#4 [internal function]: WHCM\Controllers\MainController->admin()
+#5 /home2/bazarekhane/postyar-private/app/Core/Router.php(98): call_user_func_array()
+#6 /home2/bazarekhane/postyar-private/app/Core/Router.php(76): WHCM\Core\Router::execute()
+#7 /home2/bazarekhane/postyar-private/public/index.php(206): WHCM\Core\Router::dispatch()
+#8 /home2/bazarekhane/public_html/index.php(15): require('/home2/bazarekh...')
+#9 {main}
+[20-Aug-2026 02:50:03 Asia/Tehran] [Postyar Dashboard] ticket categories: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'bazarekhane_postsql.ticket_categories' doesn't exist
+[20-Aug-2026 02:50:04 Asia/Tehran] [Postyar Router] FATAL: Error: Call to undefined method WHCM\Core\Auth::requireLogin() in /home2/bazarekhane/postyar-private/app/Controllers/MainController.php:2929 | Trace: #0 [internal function]: WHCM\Controllers\MainController->getPushStatus()
+#1 /home2/bazarekhane/postyar-private/app/Core/Router.php(98): call_user_func_array()
+#2 /home2/bazarekhane/postyar-private/app/Core/Router.php(76): WHCM\Core\Router::execute()
+#3 /home2/bazarekhane/postyar-private/public/index.php(206): WHCM\Core\Router::dispatch()
+#4 /home2/bazarekhane/public_html/index.php(15): require('/home2/bazarekh...')
+#5 {main}
+[20-Aug-2026 02:50:51 Asia/Tehran] [Postyar Dashboard] ticket categories: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'bazarekhane_postsql.ticket_categories' doesn't exist
+[20-Aug-2026 02:50:51 Asia/Tehran] [Postyar Router] FATAL: Error: Call to undefined method WHCM\Core\Auth::requireLogin() in /home2/bazarekhane/postyar-private/app/Controllers/MainController.php:2929 | Trace: #0 [internal function]: WHCM\Controllers\MainController->getPushStatus()
+#1 /home2/bazarekhane/postyar-private/app/Core/Router.php(98): call_user_func_array()
+#2 /home2/bazarekhane/postyar-private/app/Core/Router.php(76): WHCM\Core\Router::execute()
+#3 /home2/bazarekhane/postyar-private/public/index.php(206): WHCM\Core\Router::dispatch()
+#4 /home2/bazarekhane/public_html/index.php(15): require('/home2/bazarekh...')
+#5 {main}
+[20-Aug-2026 02:51:03 Asia/Tehran] [Postyar Dashboard] ticket categories: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'bazarekhane_postsql.ticket_categories' doesn't exist
+[20-Aug-2026 02:51:08 Asia/Tehran] PHP Warning:  Undefined variable $recipient_count in /home2/bazarekhane/postyar-private/app/Views/partials/admin-sms-settings.php on line 194
+[20-Aug-2026 02:51:08 Asia/Tehran] [Postyar Router] FATAL: TypeError: WHCM\Domain\TextFormat::fa_digits(): Argument #1 ($str) must be of type string, null given, called in /home2/bazarekhane/postyar-private/app/Views/partials/admin-sms-settings.php on line 194 in /home2/bazarekhane/postyar-private/app/Domain/TextFormat.php:22 | Trace: #0 /home2/bazarekhane/postyar-private/app/Views/partials/admin-sms-settings.php(194): WHCM\Domain\TextFormat::fa_digits()
+#1 /home2/bazarekhane/postyar-private/app/Views/admin.php(1214): include('/home2/bazarekh...')
+#2 /home2/bazarekhane/postyar-private/app/Controllers/BaseController.php(133): include('/home2/bazarekh...')
+#3 /home2/bazarekhane/postyar-private/app/Controllers/MainController.php(812): WHCM\Controllers\BaseController->render()
+#4 [internal function]: WHCM\Controllers\MainController->admin()
+#5 /home2/bazarekhane/postyar-private/app/Core/Router.php(98): call_user_func_array()
+#6 /home2/bazarekhane/postyar-private/app/Core/Router.php(76): WHCM\Core\Router::execute()
+#7 /home2/bazarekhane/postyar-private/public/index.php(206): WHCM\Core\Router::dispatch()
+#8 /home2/bazarekhane/public_html/index.php(15): require('/home2/bazarekh...')
+#9 {main}
+[20-Aug-2026 02:51:11 Asia/Tehran] [Postyar Dashboard] ticket categories: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'bazarekhane_postsql.ticket_categories' doesn't exist
+[20-Aug-2026 02:51:12 Asia/Tehran] [Postyar Router] FATAL: Error: Call to undefined method WHCM\Core\Auth::requireLogin() in /home2/bazarekhane/postyar-private/app/Controllers/MainController.php:2929 | Trace: #0 [internal function]: WHCM\Controllers\MainController->getPushStatus()
+#1 /home2/bazarekhane/postyar-private/app/Core/Router.php(98): call_user_func_array()
+#2 /home2/bazarekhane/postyar-private/app/Core/Router.php(76): WHCM\Core\Router::execute()
+#3 /home2/bazarekhane/postyar-private/public/index.php(206): WHCM\Core\Router::dispatch()
+#4 /home2/bazarekhane/public_html/index.php(15): require('/home2/bazarekh...')
+#5 {main}
+[20-Aug-2026 02:53:36 Asia/Tehran] PHP Warning:  Undefined variable $recipient_count in /home2/bazarekhane/postyar-private/app/Views/partials/admin-sms-settings.php on line 194
+[20-Aug-2026 02:53:36 Asia/Tehran] [Postyar Router] FATAL: TypeError: WHCM\Domain\TextFormat::fa_digits(): Argument #1 ($str) must be of type string, null given, called in /home2/bazarekhane/postyar-private/app/Views/partials/admin-sms-settings.php on line 194 in /home2/bazarekhane/postyar-private/app/Domain/TextFormat.php:22 | Trace: #0 /home2/bazarekhane/postyar-private/app/Views/partials/admin-sms-settings.php(194): WHCM\Domain\TextFormat::fa_digits()
+#1 /home2/bazarekhane/postyar-private/app/Views/admin.php(1214): include('/home2/bazarekh...')
+#2 /home2/bazarekhane/postyar-private/app/Controllers/BaseController.php(133): include('/home2/bazarekh...')
+#3 /home2/bazarekhane/postyar-private/app/Controllers/MainController.php(812): WHCM\Controllers\BaseController->render()
+#4 [internal function]: WHCM\Controllers\MainController->admin()
+#5 /home2/bazarekhane/postyar-private/app/Core/Router.php(98): call_user_func_array()
+#6 /home2/bazarekhane/postyar-private/app/Core/Router.php(76): WHCM\Core\Router::execute()
+#7 /home2/bazarekhane/postyar-private/public/index.php(206): WHCM\Core\Router::dispatch()
+#8 /home2/bazarekhane/public_html/index.php(15): require('/home2/bazarekh...')
+#9 {main}
+[20-Aug-2026 02:53:41 Asia/Tehran] [Postyar Dashboard] ticket categories: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'bazarekhane_postsql.ticket_categories' doesn't exist
+[20-Aug-2026 02:53:41 Asia/Tehran] [Postyar Router] FATAL: Error: Call to undefined method WHCM\Core\Auth::requireLogin() in /home2/bazarekhane/postyar-private/app/Controllers/MainController.php:2929 | Trace: #0 [internal function]: WHCM\Controllers\MainController->getPushStatus()
+#1 /home2/bazarekhane/postyar-private/app/Core/Router.php(98): call_user_func_array()
+#2 /home2/bazarekhane/postyar-private/app/Core/Router.php(76): WHCM\Core\Router::execute()
+#3 /home2/bazarekhane/postyar-private/public/index.php(206): WHCM\Core\Router::dispatch()
+#4 /home2/bazarekhane/public_html/index.php(15): require('/home2/bazarekh...')
+#5 {main}
+[20-Aug-2026 03:00:43 Asia/Tehran] PHP Warning:  Undefined variable $recipient_count in /home2/bazarekhane/postyar-private/app/Views/partials/admin-sms-settings.php on line 194
+[20-Aug-2026 03:00:43 Asia/Tehran] [Postyar Router] FATAL: TypeError: WHCM\Domain\TextFormat::fa_digits(): Argument #1 ($str) must be of type string, null given, called in /home2/bazarekhane/postyar-private/app/Views/partials/admin-sms-settings.php on line 194 in /home2/bazarekhane/postyar-private/app/Domain/TextFormat.php:22 | Trace: #0 /home2/bazarekhane/postyar-private/app/Views/partials/admin-sms-settings.php(194): WHCM\Domain\TextFormat::fa_digits()
+#1 /home2/bazarekhane/postyar-private/app/Views/admin.php(1214): include('/home2/bazarekh...')
+#2 /home2/bazarekhane/postyar-private/app/Controllers/BaseController.php(133): include('/home2/bazarekh...')
+#3 /home2/bazarekhane/postyar-private/app/Controllers/MainController.php(812): WHCM\Controllers\BaseController->render()
+#4 [internal function]: WHCM\Controllers\MainController->admin()
+#5 /home2/bazarekhane/postyar-private/app/Core/Router.php(98): call_user_func_array()
+#6 /home2/bazarekhane/postyar-private/app/Core/Router.php(76): WHCM\Core\Router::execute()
+#7 /home2/bazarekhane/postyar-private/public/index.php(206): WHCM\Core\Router::dispatch()
+#8 /home2/bazarekhane/public_html/index.php(15): require('/home2/bazarekh...')
+#9 {main}
+[20-Aug-2026 03:07:15 Asia/Tehran] PHP Warning:  Undefined variable $recipient_count in /home2/bazarekhane/postyar-private/app/Views/partials/admin-sms-settings.php on line 194
+[20-Aug-2026 03:07:15 Asia/Tehran] [Postyar Router] FATAL: TypeError: WHCM\Domain\TextFormat::fa_digits(): Argument #1 ($str) must be of type string, null given, called in /home2/bazarekhane/postyar-private/app/Views/partials/admin-sms-settings.php on line 194 in /home2/bazarekhane/postyar-private/app/Domain/TextFormat.php:22 | Trace: #0 /home2/bazarekhane/postyar-private/app/Views/partials/admin-sms-settings.php(194): WHCM\Domain\TextFormat::fa_digits()
+#1 /home2/bazarekhane/postyar-private/app/Views/admin.php(1214): include('/home2/bazarekh...')
+#2 /home2/bazarekhane/postyar-private/app/Controllers/BaseController.php(133): include('/home2/bazarekh...')
+#3 /home2/bazarekhane/postyar-private/app/Controllers/MainController.php(812): WHCM\Controllers\BaseController->render()
+#4 [internal function]: WHCM\Controllers\MainController->admin()
+#5 /home2/bazarekhane/postyar-private/app/Core/Router.php(98): call_user_func_array()
+#6 /home2/bazarekhane/postyar-private/app/Core/Router.php(76): WHCM\Core\Router::execute()
+#7 /home2/bazarekhane/postyar-private/public/index.php(206): WHCM\Core\Router::dispatch()
+#8 /home2/bazarekhane/public_html/index.php(15): require('/home2/bazarekh...')
+#9 {main}
+[20-Aug-2026 03:07:21 Asia/Tehran] PHP Warning:  Undefined variable $recipient_count in /home2/bazarekhane/postyar-private/app/Views/partials/admin-sms-settings.php on line 194
+[20-Aug-2026 03:07:21 Asia/Tehran] [Postyar Router] FATAL: TypeError: WHCM\Domain\TextFormat::fa_digits(): Argument #1 ($str) must be of type string, null given, called in /home2/bazarekhane/postyar-private/app/Views/partials/admin-sms-settings.php on line 194 in /home2/bazarekhane/postyar-private/app/Domain/TextFormat.php:22 | Trace: #0 /home2/bazarekhane/postyar-private/app/Views/partials/admin-sms-settings.php(194): WHCM\Domain\TextFormat::fa_digits()
+#1 /home2/bazarekhane/postyar-private/app/Views/admin.php(1214): include('/home2/bazarekh...')
+#2 /home2/bazarekhane/postyar-private/app/Controllers/BaseController.php(133): include('/home2/bazarekh...')
+#3 /home2/bazarekhane/postyar-private/app/Controllers/MainController.php(812): WHCM\Controllers\BaseController->render()
+#4 [internal function]: WHCM\Controllers\MainController->admin()
+#5 /home2/bazarekhane/postyar-private/app/Core/Router.php(98): call_user_func_array()
+#6 /home2/bazarekhane/postyar-private/app/Core/Router.php(76): WHCM\Core\Router::execute()
+#7 /home2/bazarekhane/postyar-private/public/index.php(206): WHCM\Core\Router::dispatch()
+#8 /home2/bazarekhane/public_html/index.php(15): require('/home2/bazarekh...')
+#9 {main}
+[20-Aug-2026 03:07:22 Asia/Tehran] PHP Warning:  Undefined variable $recipient_count in /home2/bazarekhane/postyar-private/app/Views/partials/admin-sms-settings.php on line 194
+[20-Aug-2026 03:07:22 Asia/Tehran] [Postyar Router] FATAL: TypeError: WHCM\Domain\TextFormat::fa_digits(): Argument #1 ($str) must be of type string, null given, called in /home2/bazarekhane/postyar-private/app/Views/partials/admin-sms-settings.php on line 194 in /home2/bazarekhane/postyar-private/app/Domain/TextFormat.php:22 | Trace: #0 /home2/bazarekhane/postyar-private/app/Views/partials/admin-sms-settings.php(194): WHCM\Domain\TextFormat::fa_digits()
+#1 /home2/bazarekhane/postyar-private/app/Views/admin.php(1214): include('/home2/bazarekh...')
+#2 /home2/bazarekhane/postyar-private/app/Controllers/BaseController.php(133): include('/home2/bazarekh...')
+#3 /home2/bazarekhane/postyar-private/app/Controllers/MainController.php(812): WHCM\Controllers\BaseController->render()
+#4 [internal function]: WHCM\Controllers\MainController->admin()
+#5 /home2/bazarekhane/postyar-private/app/Core/Router.php(98): call_user_func_array()
+#6 /home2/bazarekhane/postyar-private/app/Core/Router.php(76): WHCM\Core\Router::execute()
+#7 /home2/bazarekhane/postyar-private/public/index.php(206): WHCM\Core\Router::dispatch()
+#8 /home2/bazarekhane/public_html/index.php(15): require('/home2/bazarekh...')
+#9 {main}
+[20-Aug-2026 03:07:29 Asia/Tehran] PHP Warning:  Undefined variable $recipient_count in /home2/bazarekhane/postyar-private/app/Views/partials/admin-sms-settings.php on line 194
+[20-Aug-2026 03:07:29 Asia/Tehran] [Postyar Router] FATAL: TypeError: WHCM\Domain\TextFormat::fa_digits(): Argument #1 ($str) must be of type string, null given, called in /home2/bazarekhane/postyar-private/app/Views/partials/admin-sms-settings.php on line 194 in /home2/bazarekhane/postyar-private/app/Domain/TextFormat.php:22 | Trace: #0 /home2/bazarekhane/postyar-private/app/Views/partials/admin-sms-settings.php(194): WHCM\Domain\TextFormat::fa_digits()
+#1 /home2/bazarekhane/postyar-private/app/Views/admin.php(1214): include('/home2/bazarekh...')
+#2 /home2/bazarekhane/postyar-private/app/Controllers/BaseController.php(133): include('/home2/bazarekh...')
+#3 /home2/bazarekhane/postyar-private/app/Controllers/MainController.php(812): WHCM\Controllers\BaseController->render()
+#4 [internal function]: WHCM\Controllers\MainController->admin()
+#5 /home2/bazarekhane/postyar-private/app/Core/Router.php(98): call_user_func_array()
+#6 /home2/bazarekhane/postyar-private/app/Core/Router.php(76): WHCM\Core\Router::execute()
+#7 /home2/bazarekhane/postyar-private/public/index.php(206): WHCM\Core\Router::dispatch()
+#8 /home2/bazarekhane/public_html/index.php(15): require('/home2/bazarekh...')
+#9 {main}
+[20-Aug-2026 03:07:30 Asia/Tehran] PHP Warning:  Undefined variable $recipient_count in /home2/bazarekhane/postyar-private/app/Views/partials/admin-sms-settings.php on line 194
+[20-Aug-2026 03:07:30 Asia/Tehran] [Postyar Router] FATAL: TypeError: WHCM\Domain\TextFormat::fa_digits(): Argument #1 ($str) must be of type string, null given, called in /home2/bazarekhane/postyar-private/app/Views/partials/admin-sms-settings.php on line 194 in /home2/bazarekhane/postyar-private/app/Domain/TextFormat.php:22 | Trace: #0 /home2/bazarekhane/postyar-private/app/Views/partials/admin-sms-settings.php(194): WHCM\Domain\TextFormat::fa_digits()
+#1 /home2/bazarekhane/postyar-private/app/Views/admin.php(1214): include('/home2/bazarekh...')
+#2 /home2/bazarekhane/postyar-private/app/Controllers/BaseController.php(133): include('/home2/bazarekh...')
+#3 /home2/bazarekhane/postyar-private/app/Controllers/MainController.php(812): WHCM\Controllers\BaseController->render()
+#4 [internal function]: WHCM\Controllers\MainController->admin()
+#5 /home2/bazarekhane/postyar-private/app/Core/Router.php(98): call_user_func_array()
+#6 /home2/bazarekhane/postyar-private/app/Core/Router.php(76): WHCM\Core\Router::execute()
+#7 /home2/bazarekhane/postyar-private/public/index.php(206): WHCM\Core\Router::dispatch()
+#8 /home2/bazarekhane/public_html/index.php(15): require('/home2/bazarekh...')
+#9 {main}
+[20-Aug-2026 03:07:32 Asia/Tehran] [Postyar Dashboard] ticket categories: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'bazarekhane_postsql.ticket_categories' doesn't exist
+[20-Aug-2026 03:07:32 Asia/Tehran] [Postyar Router] FATAL: Error: Call to undefined method WHCM\Core\Auth::requireLogin() in /home2/bazarekhane/postyar-private/app/Controllers/MainController.php:2929 | Trace: #0 [internal function]: WHCM\Controllers\MainController->getPushStatus()
+#1 /home2/bazarekhane/postyar-private/app/Core/Router.php(98): call_user_func_array()
+#2 /home2/bazarekhane/postyar-private/app/Core/Router.php(76): WHCM\Core\Router::execute()
+#3 /home2/bazarekhane/postyar-private/public/index.php(206): WHCM\Core\Router::dispatch()
+#4 /home2/bazarekhane/public_html/index.php(15): require('/home2/bazarekh...')
+#5 {main}
+[20-Aug-2026 03:08:15 Asia/Tehran] PHP Warning:  Undefined variable $recipient_count in /home2/bazarekhane/postyar-private/app/Views/partials/admin-sms-settings.php on line 194
+[20-Aug-2026 03:08:15 Asia/Tehran] [Postyar Router] FATAL: TypeError: WHCM\Domain\TextFormat::fa_digits(): Argument #1 ($str) must be of type string, null given, called in /home2/bazarekhane/postyar-private/app/Views/partials/admin-sms-settings.php on line 194 in /home2/bazarekhane/postyar-private/app/Domain/TextFormat.php:22 | Trace: #0 /home2/bazarekhane/postyar-private/app/Views/partials/admin-sms-settings.php(194): WHCM\Domain\TextFormat::fa_digits()
+#1 /home2/bazarekhane/postyar-private/app/Views/admin.php(1214): include('/home2/bazarekh...')
+#2 /home2/bazarekhane/postyar-private/app/Controllers/BaseController.php(133): include('/home2/bazarekh...')
+#3 /home2/bazarekhane/postyar-private/app/Controllers/MainController.php(812): WHCM\Controllers\BaseController->render()
+#4 [internal function]: WHCM\Controllers\MainController->admin()
+#5 /home2/bazarekhane/postyar-private/app/Core/Router.php(98): call_user_func_array()
+#6 /home2/bazarekhane/postyar-private/app/Core/Router.php(76): WHCM\Core\Router::execute()
+#7 /home2/bazarekhane/postyar-private/public/index.php(206): WHCM\Core\Router::dispatch()
+#8 /home2/bazarekhane/public_html/index.php(15): require('/home2/bazarekh...')
+#9 {main}
+[20-Aug-2026 03:08:37 Asia/Tehran] PHP Warning:  Undefined variable $recipient_count in /home2/bazarekhane/postyar-private/app/Views/partials/admin-sms-settings.php on line 194
+[20-Aug-2026 03:08:37 Asia/Tehran] [Postyar Router] FATAL: TypeError: WHCM\Domain\TextFormat::fa_digits(): Argument #1 ($str) must be of type string, null given, called in /home2/bazarekhane/postyar-private/app/Views/partials/admin-sms-settings.php on line 194 in /home2/bazarekhane/postyar-private/app/Domain/TextFormat.php:22 | Trace: #0 /home2/bazarekhane/postyar-private/app/Views/partials/admin-sms-settings.php(194): WHCM\Domain\TextFormat::fa_digits()
+#1 /home2/bazarekhane/postyar-private/app/Views/admin.php(1214): include('/home2/bazarekh...')
+#2 /home2/bazarekhane/postyar-private/app/Controllers/BaseController.php(133): include('/home2/bazarekh...')
+#3 /home2/bazarekhane/postyar-private/app/Controllers/MainController.php(812): WHCM\Controllers\BaseController->render()
+#4 [internal function]: WHCM\Controllers\MainController->admin()
+#5 /home2/bazarekhane/postyar-private/app/Core/Router.php(98): call_user_func_array()
+#6 /home2/bazarekhane/postyar-private/app/Core/Router.php(76): WHCM\Core\Router::execute()
+#7 /home2/bazarekhane/postyar-private/public/index.php(206): WHCM\Core\Router::dispatch()
+#8 /home2/bazarekhane/public_html/index.php(15): require('/home2/bazarekh...')
+#9 {main}
+[20-Aug-2026 03:12:31 Asia/Tehran] PHP Warning:  Undefined variable $recipient_count in /home2/bazarekhane/postyar-private/app/Views/partials/admin-sms-settings.php on line 194
+[20-Aug-2026 03:12:31 Asia/Tehran] [Postyar Router] FATAL: TypeError: WHCM\Domain\TextFormat::fa_digits(): Argument #1 ($str) must be of type string, null given, called in /home2/bazarekhane/postyar-private/app/Views/partials/admin-sms-settings.php on line 194 in /home2/bazarekhane/postyar-private/app/Domain/TextFormat.php:22 | Trace: #0 /home2/bazarekhane/postyar-private/app/Views/partials/admin-sms-settings.php(194): WHCM\Domain\TextFormat::fa_digits()
+#1 /home2/bazarekhane/postyar-private/app/Views/admin.php(1214): include('/home2/bazarekh...')
+#2 /home2/bazarekhane/postyar-private/app/Controllers/BaseController.php(133): include('/home2/bazarekh...')
+#3 /home2/bazarekhane/postyar-private/app/Controllers/MainController.php(812): WHCM\Controllers\BaseController->render()
+#4 [internal function]: WHCM\Controllers\MainController->admin()
+#5 /home2/bazarekhane/postyar-private/app/Core/Router.php(98): call_user_func_array()
+#6 /home2/bazarekhane/postyar-private/app/Core/Router.php(76): WHCM\Core\Router::execute()
+#7 /home2/bazarekhane/postyar-private/public/index.php(206): WHCM\Core\Router::dispatch()
+#8 /home2/bazarekhane/public_html/index.php(15): require('/home2/bazarekh...')
+#9 {main}
+[20-Aug-2026 03:12:33 Asia/Tehran] PHP Warning:  Undefined variable $recipient_count in /home2/bazarekhane/postyar-private/app/Views/partials/admin-sms-settings.php on line 194
+[20-Aug-2026 03:12:33 Asia/Tehran] [Postyar Router] FATAL: TypeError: WHCM\Domain\TextFormat::fa_digits(): Argument #1 ($str) must be of type string, null given, called in /home2/bazarekhane/postyar-private/app/Views/partials/admin-sms-settings.php on line 194 in /home2/bazarekhane/postyar-private/app/Domain/TextFormat.php:22 | Trace: #0 /home2/bazarekhane/postyar-private/app/Views/partials/admin-sms-settings.php(194): WHCM\Domain\TextFormat::fa_digits()
+#1 /home2/bazarekhane/postyar-private/app/Views/admin.php(1214): include('/home2/bazarekh...')
+#2 /home2/bazarekhane/postyar-private/app/Controllers/BaseController.php(133): include('/home2/bazarekh...')
+#3 /home2/bazarekhane/postyar-private/app/Controllers/MainController.php(812): WHCM\Controllers\BaseController->render()
+#4 [internal function]: WHCM\Controllers\MainController->admin()
+#5 /home2/bazarekhane/postyar-private/app/Core/Router.php(98): call_user_func_array()
+#6 /home2/bazarekhane/postyar-private/app/Core/Router.php(76): WHCM\Core\Router::execute()
+#7 /home2/bazarekhane/postyar-private/public/index.php(206): WHCM\Core\Router::dispatch()
+#8 /home2/bazarekhane/public_html/index.php(15): require('/home2/bazarekh...')
+#9 {main}
+[20-Aug-2026 03:12:40 Asia/Tehran] [Postyar Dashboard] ticket categories: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'bazarekhane_postsql.ticket_categories' doesn't exist
+[20-Aug-2026 03:12:40 Asia/Tehran] [Postyar Router] FATAL: Error: Call to undefined method WHCM\Core\Auth::requireLogin() in /home2/bazarekhane/postyar-private/app/Controllers/MainController.php:2929 | Trace: #0 [internal function]: WHCM\Controllers\MainController->getPushStatus()
+#1 /home2/bazarekhane/postyar-private/app/Core/Router.php(98): call_user_func_array()
+#2 /home2/bazarekhane/postyar-private/app/Core/Router.php(76): WHCM\Core\Router::execute()
+#3 /home2/bazarekhane/postyar-private/public/index.php(206): WHCM\Core\Router::dispatch()
+#4 /home2/bazarekhane/public_html/index.php(15): require('/home2/bazarekh...')
+#5 {main}
+[20-Aug-2026 03:12:53 Asia/Tehran] [Postyar Dashboard] ticket categories: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'bazarekhane_postsql.ticket_categories' doesn't exist
+[20-Aug-2026 03:35:44 Asia/Tehran] [Postyar Migration] START v28_legacy_schema_repair
+[20-Aug-2026 03:35:44 Asia/Tehran] [Postyar Migration] OK v28_legacy_schema_repair
+[20-Aug-2026 03:35:44 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 158
+[20-Aug-2026 03:35:44 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 158
+[20-Aug-2026 03:35:44 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 158
+[20-Aug-2026 03:35:44 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 158
+[20-Aug-2026 03:35:44 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 158
+[20-Aug-2026 03:35:44 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 158
+[20-Aug-2026 03:35:44 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 158
+[20-Aug-2026 03:35:44 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 158
+[20-Aug-2026 03:35:44 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 158
+[20-Aug-2026 03:35:44 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 158
+[20-Aug-2026 03:35:48 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 158
+[20-Aug-2026 03:35:48 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 158
+[20-Aug-2026 03:35:48 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 158
+[20-Aug-2026 03:35:48 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 158
+[20-Aug-2026 03:35:48 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 158
+[20-Aug-2026 03:35:48 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 158
+[20-Aug-2026 03:35:48 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 158
+[20-Aug-2026 03:35:48 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 158
+[20-Aug-2026 03:35:48 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 158
+[20-Aug-2026 03:35:48 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 158
+[20-Aug-2026 03:35:50 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 158
+[20-Aug-2026 03:35:50 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 158
+[20-Aug-2026 03:35:50 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 158
+[20-Aug-2026 03:35:50 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 158
+[20-Aug-2026 03:35:50 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 158
+[20-Aug-2026 03:35:50 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 158
+[20-Aug-2026 03:35:50 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 158
+[20-Aug-2026 03:35:50 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 158
+[20-Aug-2026 03:35:50 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 158
+[20-Aug-2026 03:35:50 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 158
+[20-Aug-2026 03:36:14 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 158
+[20-Aug-2026 03:36:14 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 158
+[20-Aug-2026 03:36:14 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 158
+[20-Aug-2026 03:36:14 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 158
+[20-Aug-2026 03:36:14 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 158
+[20-Aug-2026 03:36:14 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 158
+[20-Aug-2026 03:36:14 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 158
+[20-Aug-2026 03:36:14 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 158
+[20-Aug-2026 03:36:14 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 158
+[20-Aug-2026 03:36:14 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 158
+[20-Aug-2026 03:40:46 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 158
+[20-Aug-2026 03:40:46 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 158
+[20-Aug-2026 03:40:46 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 158
+[20-Aug-2026 03:40:46 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 158
+[20-Aug-2026 03:40:46 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 158
+[20-Aug-2026 03:40:46 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 158
+[20-Aug-2026 03:40:46 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 158
+[20-Aug-2026 03:40:46 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 158
+[20-Aug-2026 03:40:46 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 158
+[20-Aug-2026 03:40:46 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 158
+[20-Aug-2026 03:41:25 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 158
+[20-Aug-2026 03:41:25 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 158
+[20-Aug-2026 03:41:25 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 158
+[20-Aug-2026 03:41:25 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 158
+[20-Aug-2026 03:41:25 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 158
+[20-Aug-2026 03:41:25 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 158
+[20-Aug-2026 03:41:25 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 158
+[20-Aug-2026 03:41:25 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 158
+[20-Aug-2026 03:41:25 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 158
+[20-Aug-2026 03:41:25 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 158
+[20-Aug-2026 03:42:28 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 158
+[20-Aug-2026 03:42:28 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 158
+[20-Aug-2026 03:42:28 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 158
+[20-Aug-2026 03:42:28 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 158
+[20-Aug-2026 03:42:28 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 158
+[20-Aug-2026 03:42:28 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 158
+[20-Aug-2026 03:42:28 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 158
+[20-Aug-2026 03:42:28 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 158
+[20-Aug-2026 03:42:28 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 158
+[20-Aug-2026 03:42:28 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 158
+[20-Aug-2026 03:43:04 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 158
+[20-Aug-2026 03:43:04 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 158
+[20-Aug-2026 03:43:04 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 158
+[20-Aug-2026 03:43:04 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 158
+[20-Aug-2026 03:43:04 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 158
+[20-Aug-2026 03:43:04 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 158
+[20-Aug-2026 03:43:04 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 158
+[20-Aug-2026 03:43:04 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 158
+[20-Aug-2026 03:43:04 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 158
+[20-Aug-2026 03:43:04 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 158
+[20-Aug-2026 03:48:30 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 158
+[20-Aug-2026 03:48:30 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 158
+[20-Aug-2026 03:48:30 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 158
+[20-Aug-2026 03:48:30 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 158
+[20-Aug-2026 03:48:30 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 158
+[20-Aug-2026 03:48:30 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 158
+[20-Aug-2026 03:48:30 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 158
+[20-Aug-2026 03:48:30 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 158
+[20-Aug-2026 03:48:30 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 158
+[20-Aug-2026 03:48:30 Asia/Tehran] PHP Warning:  Undefined array key "subject" in /home2/bazarekhane/postyar-private/app/Views/partials/admin-email-settings.php on line 158
+[20-Aug-2026 04:12:21 Asia/Tehran] [Postyar] {"ts":"2026-08-20T00:42:21+00:00","level":"warning","message":"ad_order_create_rejected","request_id":"c4d62f4f2cbc996aa10204bceabb8b74","method":"POST","path":"/index.php","context":{"user_id":1,"reason":"SQLSTATE[21S01]: Insert value list does not match column list: 1136 Column count doesn't match value count at row 1"}}
+[20-Aug-2026 04:54:08 Asia/Tehran] [Postyar] {"ts":"2026-08-20T01:24:08+00:00","level":"warning","message":"ad_order_create_rejected","request_id":"d21934fc4a20b4bd32fb7ac6bb2600ab","method":"POST","path":"/index.php","context":{"user_id":1,"reason":"SQLSTATE[21S01]: Insert value list does not match column list: 1136 Column count doesn't match value count at row 1"}}
+[20-Aug-2026 14:09:28 Asia/Tehran] [Postyar] {"ts":"2026-08-20T10:39:28+00:00","level":"warning","message":"ad_order_create_rejected","request_id":"2dc0f2d78da2f8a6ce2a43fa588b3d18","method":"POST","path":"/index.php","context":{"user_id":1,"reason":"SQLSTATE[21S01]: Insert value list does not match column list: 1136 Column count doesn't match value count at row 1"}}
+[20-Aug-2026 14:35:41 Asia/Tehran] [Postyar] {"ts":"2026-08-20T11:05:41+00:00","level":"warning","message":"ad_order_create_failed","request_id":"046920d77a2b5905b9a6001c4b1ef210","method":"POST","path":"/index.php","context":{"user_id":1,"reason":"SQLSTATE[21S01]: Insert value list does not match column list: 1136 Column count doesn't match value count at row 1"}}
+[20-Aug-2026 14:54:45 Asia/Tehran] [Postyar Router] FATAL: PDOException: There is no active transaction in /home2/bazarekhane/postyar-private/app/Core/Transaction.php:18 | Trace: #0 /home2/bazarekhane/postyar-private/app/Core/Transaction.php(18): PDO->commit()
+#1 /home2/bazarekhane/postyar-private/app/Domain/AdSales.php(131): WHCM\Core\Transaction::run()
+#2 /home2/bazarekhane/postyar-private/app/Controllers/MainController.php(957): WHCM\Domain\AdSales::quote()
+#3 [internal function]: WHCM\Controllers\MainController->handleAdQuote()
+#4 /home2/bazarekhane/postyar-private/app/Core/Router.php(98): call_user_func_array()
+#5 /home2/bazarekhane/postyar-private/app/Core/Router.php(76): WHCM\Core\Router::execute()
+#6 /home2/bazarekhane/postyar-private/public/index.php(206): WHCM\Core\Router::dispatch()
+#7 /home2/bazarekhane/public_html/index.php(15): require('/home2/bazarekh...')
+#8 {main}
+[20-Aug-2026 14:55:56 Asia/Tehran] [Postyar Router] FATAL: PDOException: There is no active transaction in /home2/bazarekhane/postyar-private/app/Core/Transaction.php:18 | Trace: #0 /home2/bazarekhane/postyar-private/app/Core/Transaction.php(18): PDO->commit()
+#1 /home2/bazarekhane/postyar-private/app/Domain/AdSales.php(154): WHCM\Core\Transaction::run()
+#2 /home2/bazarekhane/postyar-private/app/Controllers/MainController.php(966): WHCM\Domain\AdSales::approveCardPayment()
+#3 [internal function]: WHCM\Controllers\MainController->handleAdPaymentApprove()
+#4 /home2/bazarekhane/postyar-private/app/Core/Router.php(98): call_user_func_array()
+#5 /home2/bazarekhane/postyar-private/app/Core/Router.php(76): WHCM\Core\Router::execute()
+#6 /home2/bazarekhane/postyar-private/public/index.php(206): WHCM\Core\Router::dispatch()
+#7 /home2/bazarekhane/public_html/index.php(15): require('/home2/bazarekh...')
+#8 {main}
